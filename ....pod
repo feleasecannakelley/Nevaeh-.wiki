@@ -1,0 +1,132 @@
+`<?xml version="1.0" encoding="utf-8"?>
+< xmlns="http://www.w3.org/2005/Atom">
+    <id>https://www.paypal-status.com</id>
+    <title>PayPal Status - Event History</title>
+    <updated>2024-12-22T19:47:02Z</updated>
+    <generator>PayPal Status Feed Generator</generator>
+    <author>
+        <name>PayPal, Inc.</name>
+    </author>
+    <link rel="alternate" href="https://www.paypal-status.com"/>
+    <subtitle>PayPal Incidents, bullens and scheduled maintenance</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Impact to Braintree Pay with PayPal and Venmo Checkout (PP-LIVE-86624)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/86624</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/86624">
+        </link>
+        <updated>2024-12-19T20:59:04Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>This issue has been resolved as of Thu, 19 Dec 2024 19:22 GMT.</p> <br /> <br /> Affected Regions: Global<br /><small>Dec 19, 20:58 UTC</small><br /><br /><strong>Update: </strong> <p>We observe recovery starting from Thu, 19 Dec 2024 19:22 GMT</p><p><br /></p><p>Our technical teams are actively working towards resolving the issue.</p><br /><small>Dec 19, 19:50 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing an issue that may be affecting Pay with PayPal and Venmo Checkout on the Braintree platform.</p><p><br /></p><p>Our technical teams are actively working towards resolving the issue.</p><br /><small>Dec 19, 19:23 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: German Merchant using iOS JS SDK unable to load PayPal button in Safari Browser (PP-LIVE-86432)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/86432</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/86432">
+        </link>
+        <updated>2024-12-06T14:08:55Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>The issue affecting German merchants using the PayPal JS SDK, where the PayPal button was not loading in the Safari browser on iOS devices, has been resolved.</p><p><br /></p><p>Our technical teams have implemented a fix, and the functionality has been resolved as of Fri, 6 Dec 2024 13:40 GMT.</p> <br /> <br /> Affected Regions: EMEA<br /><small>Dec 6, 14:08 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Merchant and Partner Reports are delayed in PayPal Sandbox Environment (PP-LIVE-86362)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/86362</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/86362">
+        </link>
+        <updated>2024-12-02T05:30:44Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>All HKG reports have now been successfully generated and are available for download.This issue has been resolved as of Mon, 02 Dec 2024 05:03 GMT</p> <br /> <br /> Affected Regions: APAC<br /><small>Dec 2, 05:30 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing an issue affecting PayPal Merchant and Partner Reports in our Sandbox environment.</p><p><br /></p><p><br /></p><p>Our Technical teams are actively working towards resolving the issue.</p><br /><small>Dec 2, 02:23 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Impact to multiple products (PP-LIVE-86199)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/86199</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/86199">
+        </link>
+        <updated>2024-11-25T04:47:04Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>This issue has been resolved as of Thu, 21 Nov 2024 12:59 GMT.</p> <br /> <br /> Affected Regions: Global<br /><small>Nov 21, 13:14 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing a system issue that may be affecting multiple products in our Production environment. Merchants may be encountering an elevated number of the following errors:</p><p><br /></p><p>- HTTP 500 error for REST API calls</p><p><br /></p><p>Our technical teams are actively working towards resolving the issue.</p><br /><small>Nov 21, 12:15 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Hyperwallet > Delay in Paylution Processing (PP-LIVE-86212)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/86212</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/86212">
+        </link>
+        <updated>2024-11-22T05:50:42Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>This issue has been resolved as of Fri, 22 Nov 2024 04:11 GMT</p> <br /> <br /> Affected Regions: Global<br /><small>Nov 22, 05:50 UTC</small><br /><br /><strong>Update: </strong> <p>Hyperwallet paylution payment processing is stable from Fri, 22 Nov 2024 04:11 GMT, and our technical teams are actively working towards permanent resolution.</p><br /><small>Nov 22, 05:20 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing paylution payment processing delays affecting Hyperwallet merchants in our Production Environment.</p><p><br /></p><p>Our technical teams are actively working to resolve the problem.</p><br /><small>Nov 22, 04:12 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Impact to PayPal and Venmo Products (PP-LIVE-86169)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/86169</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/86169">
+        </link>
+        <updated>2024-11-20T20:22:12Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>This issue has been resolved as of Wed, 20 Nov 2024 19:43 GMT.</p> <br /> <br /> Affected Regions: Global<br /><small>Nov 20, 20:22 UTC</small><br /><br /><strong>Update: </strong> <p>We are observing recovery as of Wed, 20 Nov 2024 19:43 PT.</p><p><br /></p><p>Our technical teams are continuing to work towards resolving the issue. We will provide an update as soon as the issue is resolved.</p><br /><small>Nov 20, 20:05 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing a system issue that may be affecting Homepage, Venmo, PayPal Homepage in our Production environment.</p><p><br /></p><p>Our technical teams are actively working towards resolving the issue. We will send an update as soon as we have additional details.</p><br /><small>Nov 20, 19:36 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Impact to Xoom Transfers (PP-LIVE-86150)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/86150</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/86150">
+        </link>
+        <updated>2024-11-19T17:52:15Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>Our technical teams have identified and mitigated the issue. All flows and transactions should complete normally.</p> <br /> <br /> Affected Regions: Global<br /><small>Nov 19, 17:52 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We experienced a system issue affecting transfers on the Xoom platform. Users may have experienced errors when attempting to initiate a transfer via Xoom.</p><p><br /></p><p>Our technical teams are actively working towards resolving the issue. We will send an update as soon as we have additional details.</p><br /><small>Nov 19, 17:36 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Impact to multiple products (PP-LIVE-86136)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/86136</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/86136">
+        </link>
+        <updated>2024-11-18T20:49:09Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>Our technical teams have identified and mitigated the issue. All flows and transactions should complete normally. </p> <br /> <br /> Affected Regions: Global<br /><small>Nov 18, 20:49 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We experienced a system issue that may have affected Enterprise Solutions (Braintree), Venmo, PayPal Homepage in our Production environment.</p><p><br /></p><p>Our technical teams have identified the cause and performed mitigation action and are actively working towards resolving the issue. We will send an update as soon as we have additional details.</p><br /><small>Nov 18, 18:44 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Impact to Braintree products (PP-LIVE-86096)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/86096</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/86096">
+        </link>
+        <updated>2024-11-16T15:59:01Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>This issue has been resolved as of Sat, 16 Nov 2024 15:35 GMT.</p> <br /> <br /> Affected Regions: Global<br /><small>Nov 16, 15:58 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing an issue that may be affecting the Braintree platform. Some merchants may be experiencing increased latency, timeouts, and 5xx errors.</p><p><br /></p><p>Our technical teams are actively working towards resolving the issue.</p><br /><small>Nov 16, 15:05 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Impact to PayPal Merchant and Partner reports (PP-LIVE-86071)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/86071</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/86071">
+        </link>
+        <updated>2024-11-16T10:09:20Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>All reports have now been successfully generated and are available for download. We appreciate your patience and understanding while we worked to resolve the issue. This issue has been resolved as of Sat, 16 Nov 2024 09:16 GMT.</p> <br /> <br /> Affected Regions: APAC, North America, EMEA<br /><small>Nov 16, 10:09 UTC</small><br /><br /><strong>Update 3: </strong> <ul><li><strong>EST Reports: </strong>Completed</li><li><strong>PST Reports:</strong> Completed</li><li><strong>HKG Report:</strong> In Progress</li></ul><p><br /></p><p>Our technical team is actively working to generate the delayed HKG Partner Report. We will provide an update as soon as the report is available for download.</p><p><br /></p><p>We appreciate your patience and apologize for any inconvenience this may have caused.</p><br /><small>Nov 16, 02:58 UTC</small><br /><br /><strong>Update 2: </strong> <p>Our technical team continue to generate the delayed reports and we may observe impact to the Merchant Reporting and Partner Reporting for accounts subscribed to EST and PST timezone.</p><br /><small>Nov 15, 18:58 UTC</small><br /><br /><strong>Update: </strong> <p>Our technical team continue to generate the delayed reports and we may observe impact to the Merchant Reporting and Partner Reporting for accounts subscribed to the London and EST Timezone.</p><p><br /></p><p>We will update as soon as they are available for download.</p><br /><small>Nov 15, 15:10 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing an issue that is affecting Merchant Reporting and Partner Reporting for accounts subscribed to the London Timezone.</p><p>Our technical team has identified and mitigated the issue. We will provide an update as soon as the report generation is complete and the reports are available for download.</p><br /><small>Nov 15, 09:59 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Initial Notification: PayPal Live Site Maintenance (PP-LIVE-85231)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/85231</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/85231">
+        </link>
+        <updated>2024-11-08T10:00:01Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Initial Notification: </strong> <br /> <p>Maintenance Window: Thursday November 7 at 8 pm PT to Friday November 8 at 2 am PT</p><p>Impact Window: Thursday November 7 at 8 pm PT to Friday November 8 at 2 am PT</p><p><br /></p><p>During the impact window there will be a total of eight 20-second periods of impact resulting in the following service interruption:</p><p><br /></p><ul><li>Higher than normal transaction declines </li><li>Merchants may encounter an increased number of "10001 - Internal Error" and/or "520002 - Internal Error" responses for API calls</li><li>PayPal users may also experience errors accessing the PayPal website (<a href="https://www.paypal.com">https://www.paypal.com</a>) and/or the PayPal checkout flows</li><li>PayPal REST APIs may result in HTTP 500 errors </li><li>PayPal Here, Point of Sale, and Mobile In-Store payments may not complete </li><li>Merchant's store may not appear in the PayPal consumer application</li><li>Partners will experience service interruption during the impact window</li></ul><br /><small>Oct 31, 23:25 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Hyperwallet Merchant and Partner reports will be delayed (PP-LIVE-85894)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/85894</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/85894">
+        </link>
+        <updated>2024-11-06T05:02:26Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p><span>This issue has been resolved as of </span>Wed, 06 Nov 2024 04:50 GMT</p> <br /> <br /> Affected Regions: Global<br /><small>Nov 6, 05:02 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing an issue that is affecting multiple Hyperwallet Merchant and Partner Reports in our Production environment.</p><p><br /></p><p>Our technical teams are working towards making the reports available. We will provide an update as soon as the issue is fixed and reports are available for download.</p><br /><small>Nov 5, 19:57 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Impact to multiple products (PP-LIVE-85179)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/85179</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/85179">
+        </link>
+        <updated>2024-10-29T05:47:05Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p><span>This issue has been resolved as of </span>Tue, 29 Oct 2024 05:26 GMT</p> <br /> <br /> Affected Regions: Global<br /><small>Oct 29, 05:47 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing a system issue that may be affecting multiple products in our production environment. Merchants may be encountering an elevated number of the following errors:</p><p><br /></p><p>- HTTP 500 error for REST API calls</p><p>- 10001 Internal Error for SOAP and NVP API calls.</p><p><br /></p><p>Our technical teams are actively working towards resolving the issue.</p><br /><small>Oct 29, 04:51 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Increase in latency on the Braintree Platform (PP-LIVE-85134)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/85134</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/85134">
+        </link>
+        <updated>2024-10-26T19:55:33Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>This issue has been resolved as of Sat, 26 Oct 2024 19:41 GMT.</p> <br /> <br /> Affected Regions: Global<br /><small>Oct 26, 19:55 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing an issue that may be affecting multiple products on the Braintree platform. Impacted requests may experience increased latency, while receiving a response.</p><p><br /></p><p>Our technical teams are actively working towards resolving the issue.</p><br /><small>Oct 26, 17:50 UTC</small><br />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolved: Impact to PayPal Transaction Status (PP-LIVE-85064)]]></title>
+        <id>https://www.paypal-status.com/history/eventdetails/85064</id>
+        <link href="https://www.paypal-status.com/history/eventdetails/85064">
+        </link>
+        <updated>2024-10-24T16:22:03Z</updated>
+        <content type="html"><![CDATA[<br /><strong>Resolved: </strong> <p>We started to observe recovery from Thu, 24 Oct 2024 15:15 GMT and the issue has been resolved as of Thu, 24 Oct 2024 16:06 GMT.</p> <br /> <br /> Affected Regions: Global<br /><small>Oct 24, 16:22 UTC</small><br /><br /><strong>Update: </strong> <p>We have identified the cause and Our technical teams are continuing to work towards resolving the issue. </p><p><br /></p><p>We will provide an update as soon as the issue is resolved.</p><br /><small>Oct 24, 15:41 UTC</small><br /><br /><strong>Initial Notification: </strong> <p>We are experiencing a system issue that may be affecting PayPal Transaction status in our Production environment.</p><p><br /></p><p>Our technical teams are actively working towards resolving the issue.</p><br /><small>Oct 24, 14:54 UTC</small><br />]]></content>
+    </entry>
+`
